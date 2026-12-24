@@ -1,0 +1,28 @@
+{
+  "name": "am-locales",
+  "owner": {
+    "name": "agent-management"
+  },
+  "plugins": [
+    {
+      "name": "locale-zh-hans",
+      "source": "./plugins/locale-zh-hans",
+      "category": "locale",
+      "description": "Simplified Chinese: the whole app and its command line",
+      "locales": {
+        "zh-Hant": "簡體中文：整個 App 與命令列",
+        "zh-Hans": "简体中文：整个 App 与命令行"
+      }
+    },
+    {
+      "name": "locale-zh-hant",
+      "source": "./plugins/locale-zh-hant",
+      "category": "locale",
+      "description": "Traditional Chinese: the whole app and its command line",
+      "locales": {
+        "zh-Hant": "繁體中文：整個 App 與命令列",
+        "zh-Hans": "繁体中文：整个 App 与命令行"
+      }
+    }
+  ]
+}
