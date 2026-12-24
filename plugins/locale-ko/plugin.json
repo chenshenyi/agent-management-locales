@@ -3,7 +3,7 @@
   "name": "locale-ko",
   "title": "한국어",
   "description": "Korean: the whole app and its command line",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "tags": [
     "Languages"
   ],
