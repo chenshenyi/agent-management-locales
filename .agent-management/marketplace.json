@@ -23,6 +23,123 @@
         "zh-Hant": "繁體中文：整個 App 與命令列",
         "zh-Hans": "繁体中文：整个 App 与命令行"
       }
+    },
+    {
+      "name": "locale-ja",
+      "source": "./plugins/locale-ja",
+      "category": "locale",
+      "description": "Japanese: the whole app and its command line",
+      "locales": {
+        "ja": "日本語: アプリ全体とコマンドライン"
+      }
+    },
+    {
+      "name": "locale-ko",
+      "source": "./plugins/locale-ko",
+      "category": "locale",
+      "description": "Korean: the whole app and its command line",
+      "locales": {
+        "ko": "한국어: 앱 전체와 명령줄"
+      }
+    },
+    {
+      "name": "locale-es",
+      "source": "./plugins/locale-es",
+      "category": "locale",
+      "description": "Spanish: the whole app and its command line",
+      "locales": {
+        "es": "Español: toda la app y su línea de comandos"
+      }
+    },
+    {
+      "name": "locale-pt-br",
+      "source": "./plugins/locale-pt-br",
+      "category": "locale",
+      "description": "Brazilian Portuguese: the whole app and its command line",
+      "locales": {
+        "pt-BR": "Português (Brasil): o app inteiro e sua linha de comando"
+      }
+    },
+    {
+      "name": "locale-fr",
+      "source": "./plugins/locale-fr",
+      "category": "locale",
+      "description": "French: the whole app and its command line",
+      "locales": {
+        "fr": "Français : toute l’application et sa ligne de commande"
+      }
+    },
+    {
+      "name": "locale-de",
+      "source": "./plugins/locale-de",
+      "category": "locale",
+      "description": "German: the whole app and its command line",
+      "locales": {
+        "de": "Deutsch: die ganze App und ihre Befehlszeile"
+      }
+    },
+    {
+      "name": "locale-it",
+      "source": "./plugins/locale-it",
+      "category": "locale",
+      "description": "Italian: the whole app and its command line",
+      "locales": {
+        "it": "Italiano: tutta l'app e la sua riga di comando"
+      }
+    },
+    {
+      "name": "locale-ru",
+      "source": "./plugins/locale-ru",
+      "category": "locale",
+      "description": "Russian: the whole app and its command line",
+      "locales": {
+        "ru": "Русский: всё приложение и его командная строка"
+      }
+    },
+    {
+      "name": "locale-tr",
+      "source": "./plugins/locale-tr",
+      "category": "locale",
+      "description": "Turkish: the whole app and its command line",
+      "locales": {
+        "tr": "Türkçe: uygulamanın tamamı ve komut satırı"
+      }
+    },
+    {
+      "name": "locale-vi",
+      "source": "./plugins/locale-vi",
+      "category": "locale",
+      "description": "Vietnamese: the whole app and its command line",
+      "locales": {
+        "vi": "Tiếng Việt: toàn bộ ứng dụng và dòng lệnh của nó"
+      }
+    },
+    {
+      "name": "locale-id",
+      "source": "./plugins/locale-id",
+      "category": "locale",
+      "description": "Indonesian: the whole app and its command line",
+      "locales": {
+        "id": "Bahasa Indonesia: seluruh aplikasi dan baris perintahnya"
+      }
+    },
+    {
+      "name": "locale-hi",
+      "source": "./plugins/locale-hi",
+      "category": "locale",
+      "description": "Hindi: the whole app and its command line",
+      "locales": {
+        "hi": "हिन्दी: पूरा ऐप और उसकी कमांड लाइन"
+      }
+    },
+    {
+      "name": "locale-ar",
+      "source": "./plugins/locale-ar",
+      "category": "locale",
+      "description": "Arabic: the whole app and its command line",
+      "locales": {
+        "ar": "العربية: التطبيق كله وسطر أوامره"
+      }
     }
   ]
 }

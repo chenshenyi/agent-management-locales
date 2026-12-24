@@ -1,0 +1,18 @@
+{
+  "protocol": 2,
+  "name": "locale-ko",
+  "title": "한국어",
+  "description": "Korean: the whole app and its command line",
+  "version": "0.1.0",
+  "tags": [
+    "Languages"
+  ],
+  "locales": {
+    "ko": "locales/ko.toml"
+  },
+  "level": "data",
+  "locale": "messages.toml",
+  "contributes": [
+    "locale"
+  ]
+}

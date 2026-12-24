@@ -1,0 +1,18 @@
+{
+  "protocol": 2,
+  "name": "locale-hi",
+  "title": "हिन्दी",
+  "description": "Hindi: the whole app and its command line",
+  "version": "0.1.0",
+  "tags": [
+    "Languages"
+  ],
+  "locales": {
+    "hi": "locales/hi.toml"
+  },
+  "level": "data",
+  "locale": "messages.toml",
+  "contributes": [
+    "locale"
+  ]
+}

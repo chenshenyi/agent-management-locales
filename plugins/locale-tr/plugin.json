@@ -1,0 +1,18 @@
+{
+  "protocol": 2,
+  "name": "locale-tr",
+  "title": "Türkçe",
+  "description": "Turkish: the whole app and its command line",
+  "version": "0.1.0",
+  "tags": [
+    "Languages"
+  ],
+  "locales": {
+    "tr": "locales/tr.toml"
+  },
+  "level": "data",
+  "locale": "messages.toml",
+  "contributes": [
+    "locale"
+  ]
+}
