@@ -8,7 +8,9 @@
     "Languages"
   ],
   "locales": {
-    "tr": "locales/tr.toml"
+    "tr": "locales/tr.toml",
+    "zh-Hant": "locales/zh-Hant.toml",
+    "zh-Hans": "locales/zh-Hans.toml"
   },
   "level": "data",
   "locale": "messages.toml",
