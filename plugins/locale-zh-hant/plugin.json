@@ -3,7 +3,7 @@
   "name": "locale-zh-hant",
   "title": "繁體中文",
   "description": "Traditional Chinese: the whole app and its command line",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "tags": [
     "Languages"
   ],
