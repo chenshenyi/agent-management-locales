@@ -3,7 +3,7 @@
   "name": "locale-de",
   "title": "Deutsch",
   "description": "German: the whole app and its command line",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "tags": [
     "Languages"
   ],
