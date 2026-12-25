@@ -3,7 +3,7 @@
   "name": "locale-ja",
   "title": "日本語",
   "description": "Japanese: the whole app and its command line",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "tags": [
     "Languages"
   ],
