@@ -166,6 +166,50 @@
         "zh-Hant": "阿拉伯文：整個 App 與命令列",
         "zh-Hans": "阿拉伯语：整个 App 与命令行"
       }
+    },
+    {
+      "name": "locale-pl",
+      "source": "./plugins/locale-pl",
+      "category": "locale",
+      "description": "Polish: the whole app and its command line",
+      "locales": {
+        "pl": "Polski: cała aplikacja i jej wiersz poleceń",
+        "zh-Hant": "波蘭文：整個 App 與命令列",
+        "zh-Hans": "波兰语：整个 App 与命令行"
+      }
+    },
+    {
+      "name": "locale-nl",
+      "source": "./plugins/locale-nl",
+      "category": "locale",
+      "description": "Dutch: the whole app and its command line",
+      "locales": {
+        "nl": "Nederlands: de hele app en de opdrachtregel",
+        "zh-Hant": "荷蘭文：整個 App 與命令列",
+        "zh-Hans": "荷兰语：整个 App 与命令行"
+      }
+    },
+    {
+      "name": "locale-uk",
+      "source": "./plugins/locale-uk",
+      "category": "locale",
+      "description": "Ukrainian: the whole app and its command line",
+      "locales": {
+        "uk": "Українська: увесь застосунок і командний рядок",
+        "zh-Hant": "烏克蘭文：整個 App 與命令列",
+        "zh-Hans": "乌克兰语：整个 App 与命令行"
+      }
+    },
+    {
+      "name": "locale-th",
+      "source": "./plugins/locale-th",
+      "category": "locale",
+      "description": "Thai: the whole app and its command line",
+      "locales": {
+        "th": "ไทย: ทั้งแอปและบรรทัดคำสั่ง",
+        "zh-Hant": "泰文：整個 App 與命令列",
+        "zh-Hans": "泰语：整个 App 与命令行"
+      }
     }
   ]
 }
